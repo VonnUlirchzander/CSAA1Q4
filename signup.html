@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #b5691d;
+            margin: 20px;
+        }
+        h2 {
+            text-align: center;
+            color: rgb(255, 255, 255);
+        }
+        label {
+            color: rgb(255, 255, 255);
+            font-weight: bold;
+        }
+        form {
+            max-width: 500px;
+            margin: auto;
+            background: rgb(246, 150, 77);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        input[type="text"], input[type="email"], input[type="password"], input[type="date"], select {
+            width: 100%;
+            margin-bottom: 5px;
+            padding: 8px;
+            box-sizing: border-box;
+        }
+        input[type="checkbox"] + label, input[type="radio"] + label {
+    
+            margin-right: 15px;
+        }
+        input[type="submit"] {
+            background-color: #a94f13;
+            color: rgb(255, 255, 255);
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        span {
+            color: red;
+            font-size: 0.9em;
+            margin-left: 10px;
+            font-weight: bold;
+        }
+        .success {
+            color: #c765094a;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 10px;
+            border-radius: 6px;
+            margin-top: 15px;
+            display: block;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+    </style>
+</head>
+<body>
+<script src="script.js"></script>
+<form onsubmit="return validateForm()">
+
+    <h2>Signup Form</h2>
+    
+    <label for="fullName">Full Name:</label><span id="nameError"></span>
+    <input type="text" id="fullName" name="fullName"><br><br>
+    
+
+    <label for="date">Birthdate:</label><span id="birthError"></span>
+    <input type="date" id="date" name="date"><br><br>
+    
+
+    <label for="sex">Sex:</label><span id="sexError"></span>
+        <select id="sex" name="sex1">
+            <option value="SELECT">SELECT</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+        </select><br><br>
+        
+
+    <label for="email">Email:</label><span id="emailError"></span>
+    <input type="email" id="email" name="email"><br><br>
+    
+    
+    <label for="username">Username:</label> <span id="usernameError"></span>
+    <input type="text" id="username" name="username">
+   <br><br>
+
+    <label for="password">Password:</label><span id="passwordError"></span>
+    <input type="password" id="password" name="password">
+    <br><br>
+
+    <label for="confirm">Confirm Password:</label><span id="confirmError"></span>
+    <input type="password" id="confirm" name="confirm">
+    <br><br>
+    
+    <h2>Q&A</h2>
+
+    <label for="site">What site did you hear about us?:</label><span id="siteError"></span>
+    <select id="site" name="site">
+        <option>SELECT</option>
+        <option>Google</option>
+        <option>Facebook</option>
+        <option>Youtube</option>
+        <option>Other</option>
+    </select>
+    <br><br>
+        
+
+    <label for="platforms">Why are you interested in our vision?</label><br> 
+    <input type="checkbox" id="env" name="platform" value="env"> <label for="env">Environment</label>
+    <input type="checkbox" id="great" name="platform" value="great"> <label for="great">Greatness</label>
+    <input type="checkbox" id="comm" name="platform" value="comm"> <label for="comm">Community</label>
+    <br><br>
+   <span id="platformError"></span><br><br>
+
+    <label for="oftenly">How oftenly have you dealt with simillar issues as this one?</label><br><br>
+     <input type="radio" id="html" name="oftenly1" value="noften">
+  <label for="noften">Not Often</label><br>
+  <input type="radio" id="css" name="oftenly1" value="soften">
+  <label for="soften">Somewhat Often</label><br>
+  <input type="radio" id="often" name="oftenly1" value="often">
+  <label for="often">Often</label> <br><br>
+    <span id="oftenlyError"></span><br><br>
+
+    <input type="submit" value="Submit"><span id="submitError"></span><br>
+
+    
+    <p class="success" id="successMsg"></p>
+
+
+</form>
+
+
+</body>
+</html>
+
+    </body>
+
+    
+    
+</body>
+</html>
